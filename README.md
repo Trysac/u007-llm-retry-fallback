@@ -1,7 +1,6 @@
 # llm-retry-fallback
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-llm-retry-fallback)](https://pypi.org/project/trysac-llm-retry-fallback/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-llm-retry-fallback)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u007-llm-retry-fallback/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u007-llm-retry-fallback/actions/workflows/ci.yml)
 
 Retries with capped exponential backoff and full jitter, RFC 9110 Retry-After parsing, an overall deadline and ordered provider fallback, all clock-injected
@@ -16,10 +15,12 @@ an overall deadline and falls back to the next provider in order.
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-llm-retry-fallback
+pip install "git+https://github.com/Trysac/u007-llm-retry-fallback"
 # or
-uv add trysac-llm-retry-fallback
+uv add "git+https://github.com/Trysac/u007-llm-retry-fallback"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
